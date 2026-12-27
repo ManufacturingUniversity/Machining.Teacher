@@ -7,5 +7,5 @@ HOME: https://m.youtube.com/@Clickspring
 
 # Index.
 - [The Process Of Making A Hand Powered Drill To Construct The Antikythera Mechanism](https://youtu.be/OtWVA7_9Rik)
-- [](https://youtu.be/h4KaiG7CpSQ)
+- [8 Old School Tips For Better Hand Filing](https://youtu.be/h4KaiG7CpSQ)
 - [Spare Parts #13 - Making A Square Broach](https://youtu.be/MYI1slVGziU)
