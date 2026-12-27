@@ -4,6 +4,7 @@ HOME: https://m.youtube.com/@Clickspring
 - [The First Precision Drill Bit - Experimental Archaeology - Understanding The Antikythera Mechanism](https://youtu.be/N1aj_3tlQhU)
 - [The First Hardenable Steel? - Experimental Archaeology - Understanding The Antikythera Mechanism](https://youtu.be/V_Mp1fNzIT8)
 - [Is This The Dividing Plate Used to Construct The Antikythera Mechanism? - Experimental Archaeology](https://youtu.be/BIUAdINXZmQ)
+- [The Incredible Surface Finish Made Possible By A Monocrystalline Diamond Cutter](https://youtu.be/QyuKlGEKtY0)
 
 # Index.
 - [The Process Of Making A Hand Powered Drill To Construct The Antikythera Mechanism](https://youtu.be/OtWVA7_9Rik)
