@@ -6,7 +6,8 @@ https://m.youtube.com/@chronovaengineering
 # Favorite.
 - [The Myford Super 7 Lathe: An Introduction](https://youtu.be/Ot469H2W7Wc)
 - [Machining a Resettable Dial for a Myford Leadscrew Handwheel](https://youtu.be/ms40Iv2boPU)
-- [
+- [Honey, I Shrunk the Steam Engine](https://youtu.be/O8txvk5m6VM)
+- 
 
 # Index.
 - [Sharpening the Flutes on a Milling Cutter](https://youtu.be/71VMTBHSghE)
