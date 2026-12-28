@@ -1,7 +1,10 @@
 https://m.youtube.com/@chronovaengineering
 
-# Favorite.
+# Top.Favorite.
 - [How To Regrind Drill Bits Using a Quorn Tool & Cutter Grinder](https://youtu.be/LcSrEQhW5Vk)
+
+# Favorite.
+- [The Myford Super 7 Lathe: An Introduction](https://youtu.be/Ot469H2W7Wc)
 
 # Index.
 - [Sharpening the Flutes on a Milling Cutter](https://youtu.be/71VMTBHSghE)
