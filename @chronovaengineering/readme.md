@@ -1,7 +1,7 @@
 https://m.youtube.com/@chronovaengineering
 
 # Favorite.
-- [How To Regrind Drill Bits Using a Quorn Tool & Cutter Grinder](
+- [How To Regrind Drill Bits Using a Quorn Tool & Cutter Grinder](https://youtu.be/LcSrEQhW5Vk)
 
 # Index.
 - [Sharpening the Flutes on a Milling Cutter](https://youtu.be/71VMTBHSghE)
